@@ -1,0 +1,21 @@
+
+================================
+       Dawson's Laundry         
+     Professional Cleaning       
+================================
+Receipt No  : #002
+Customer    : neeraj
+Date        : 2026-03-09
+Delivery    : 2026-03-14
+--------------------------------
+Item                Qty   Amount
+--------------------------------
+Shalwar Kameez Cotton    2   520.00
+Pant                  1   200.00
+--------------------------------
+TOTAL                Rs   720.00
+Status      : PENDING
+================================
+  Thank you for your business!   
+================================
+
